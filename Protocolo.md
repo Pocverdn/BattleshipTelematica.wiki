@@ -1,4 +1,6 @@
-# Mapa:
+# Vocabulario
+
+# Mapa de structuras:
 ![image](https://github.com/user-attachments/assets/8fdf5b0c-489d-455b-9dd7-c260a131224f)
 # Codificación (protocolo):
 Codificamos los archivos antes de mandarlos.
