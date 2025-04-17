@@ -28,6 +28,8 @@ Ejemplo:
     W = wait
 
 # Uso (reglas):
+El servidor esper a que se conecten dos usuarios, cuando estos se conectan empieza la secuencia del siguiente párrafo, mientras que el servidor aun recibe más usuarios para emparejarlos. 
+
 Primero se manda el archivo de barcos codificado, sin bandera por que el servidor sabe que el primer mensaje siempre son los barcos.
 Después de que ambos jugadores manden sus barcos al primer jugador en mandarlo le manda un mensaje con la bandera de turno y el otro uno con la bandera wait. El jugador que recibió el turno le manda la posición a la que va atacar (como el servidor solo recibe ataques, las banderas no son necesarias acá), el servidor dependiendo de lo que pasa le manda mensajes con banderas a ambos jugadores dependiendo de lo que pase con el ataque. Luego le manda un mensaje con la bandera wait al jugador que mando el ataque y uno con bandera turno al otro.
 
