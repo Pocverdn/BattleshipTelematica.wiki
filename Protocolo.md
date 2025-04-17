@@ -12,3 +12,18 @@ Codificamos los archivos antes de mandarlos.
 Como no vamos a usar todo el tamaño del char vamos a usar la cantidad mínima de bits que requerimos, 1 para la dirección, 4 para cada componente ubicación (por que solo va hasta 10) y 3 para el tamaño (Por que solo va hasta 5).
 Aca hay un ejemplo:
 ![image](https://github.com/user-attachments/assets/f5b6a516-f004-4314-9a0c-c874e45ea060)
+Si hay banderas que nos informan que hace el mensaje, estas serian un byte al principio del mensaje.
+Ejemplo:
+![image](https://github.com/user-attachments/assets/fb7aff1f-3aed-461e-ba9f-0d5fb33753d1)
+## Lista de banderas:
+    T = timeout.
+    t = turno.
+    S = surrender.
+    D = le diste.
+    d = te dieron.
+    G = ganaste.
+    P = perdiste.
+    H = hundiste.
+    A = agua.
+
+
