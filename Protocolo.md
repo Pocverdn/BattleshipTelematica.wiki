@@ -4,7 +4,7 @@ Nuestro protocolo tiene como objetivo ser optimo cuando viene a la a cantidad de
 El vocabulario es simple.
 Consiste en binarios de las siguientes estructuras:
 
-# Mapa de estructuras:
+## Mapa de estructuras:
 ![image](https://github.com/user-attachments/assets/8fdf5b0c-489d-455b-9dd7-c260a131224f)
 # Codificación (protocolo):
 Codificamos los archivos antes de mandarlos.
