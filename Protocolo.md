@@ -1,11 +1,12 @@
-Nuestro protocolo tiene como objetivo ser optimo cuando viene a la a cantidad de información mandadava a estar específicamente diseñado para trabajar con no solo con partidas de batalla naval, pero va a estar optimizado para las características de como se nos pedio hacer el juego específicamente. El código tiene instrucciones de como se deben cambiar las funciones para adaptar el protocolo para otras especificaciones y tiene funciones alternativas que funcionan para estas.
+Nuestro protocolo tiene como objetivo ser optimo cuando viene a la a cantidad de información mandada. Va a estar diseñado para trabajar no solo con partidas de batalla naval, pero va a estar optimizado para las características de como se nos pedio hacer el juego específicamente. El código tiene instrucciones de como se deben cambiar las funciones para adaptar el protocolo para otras especificaciones y tiene funciones alternativas que funcionan con una variedad más grande de especificaciones.
   
 # Vocabulario
 El vocabulario es simple.
-Consiste en binarios de las siguientes estructuras:
+Consiste en binarios de las siguientes estructuras, ocasional con un byte extra al frente que funciona para especificar el tipo de mensaje cuando 
 
 ## Mapa de estructuras:
 ![image](https://github.com/user-attachments/assets/8fdf5b0c-489d-455b-9dd7-c260a131224f)
+
 # Codificación:
 Codificamos los archivos antes de mandarlos.
 Como no vamos a usar todo el tamaño del char vamos a usar la cantidad mínima de bits que requerimos, 1 para la dirección, 4 para cada componente ubicación (por que solo va hasta 10) y 3 para el tamaño (Por que solo va hasta 5).
