@@ -6,7 +6,7 @@ Consiste en binarios de las siguientes estructuras:
 
 ## Mapa de estructuras:
 ![image](https://github.com/user-attachments/assets/8fdf5b0c-489d-455b-9dd7-c260a131224f)
-# Codificación (protocolo):
+# Codificación:
 Codificamos los archivos antes de mandarlos.
 Como no vamos a usar todo el tamaño del char vamos a usar la cantidad mínima de bits que requerimos, 1 para la dirección, 4 para cada componente ubicación (por que solo va hasta 10) y 3 para el tamaño (Por que solo va hasta 5).
 Aca hay un ejemplo:
