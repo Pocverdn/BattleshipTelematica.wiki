@@ -14,7 +14,7 @@ Aca hay un ejemplo:
 ![image](https://github.com/user-attachments/assets/f5b6a516-f004-4314-9a0c-c874e45ea060)
 Si hay banderas que nos informan que hace el mensaje, estas serian un byte al principio del mensaje.
 Ejemplo:
-![image](https://github.com/user-attachments/assets/fb7aff1f-3aed-461e-ba9f-0d5fb33753d1)
+![image](https://github.com/user-attachments/assets/51d5da3f-f04f-4e63-bbf4-484bfe17f0e3)
 ## Lista de banderas:
     T = timeout.
     t = turno.
