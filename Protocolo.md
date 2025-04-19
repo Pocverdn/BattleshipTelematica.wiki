@@ -37,5 +37,5 @@ Después de que ambos jugadores manden sus barcos al primer jugador en mandarlo 
 
 ![Server drawio](https://github.com/user-attachments/assets/a56412a4-895d-4cec-bf09-355afb3fbbd1)
 
-![DespliegueTelematica drawio (1)](https://github.com/user-attachments/assets/6d1456da-f1be-42a5-bcc1-ce74be831ef9)
+![DespliegueTelematica drawio (2)](https://github.com/user-attachments/assets/44b5d5cb-0795-49cc-9f33-2ca3a04feacb)
 
