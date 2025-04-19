@@ -33,8 +33,7 @@ El servidor espera a que se conecten dos usuarios, cuando estos se conectan empi
 Primero se manda el archivo de barcos codificado, sin bandera por que el servidor sabe que el primer mensaje siempre son los barcos.
 Después de que ambos jugadores manden sus barcos al primer jugador en mandarlo le manda un mensaje con la bandera de turno y el otro uno con la bandera wait. El jugador que recibió el turno le manda la posición a la que va atacar (como el servidor solo recibe ataques, las banderas no son necesarias acá), el servidor dependiendo de lo que pasa le manda mensajes con banderas a ambos jugadores dependiendo de lo que pase con el ataque. Luego le manda un mensaje con la bandera wait al jugador que mando el ataque y uno con bandera turno al otro.
 
-
-![ClientSequence drawio (1)](https://github.com/user-attachments/assets/2e51285a-94ae-434e-95f5-dcd83613a99d)
+![ClientSequence drawio (2)](https://github.com/user-attachments/assets/db963423-50bc-4adc-8ad9-96c3bae2217e)
 
 ![Server drawio](https://github.com/user-attachments/assets/a56412a4-895d-4cec-bf09-355afb3fbbd1)
 
