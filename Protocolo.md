@@ -26,6 +26,7 @@ Ejemplo:
     H = hundiste.
     A = agua.
     W = wait
+    C = Se desconecto el oponente.
 
 # Uso (reglas):
 El servidor espera a que se conecten dos usuarios, cuando estos se conectan empieza la secuencia del siguiente párrafo, mientras que el servidor aun recibe más usuarios para emparejarlos. 
